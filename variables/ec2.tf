@@ -1,5 +1,5 @@
 resource "aws_instance" "terraform" {
-  count = 2 
+  count = length(var.instances)
   ami           = var.ami_id
   instance_type = var.environment == "dev" ? "t3.micro" : "t3.medium"
   subnet_id = "subnet-068965af7cdc390de"

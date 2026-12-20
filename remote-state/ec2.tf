@@ -20,7 +20,7 @@ resource "aws_security_group" "allow_all_sg" {
     cidr_blocks      = ["0.0.0.0/0"]  
     
   }
-
+ 
    ingress {
     from_port       = 0
     to_port         = 0
