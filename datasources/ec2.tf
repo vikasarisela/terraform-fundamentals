@@ -3,10 +3,13 @@ data "aws_ami" "mongodbinfo" {
   owners      = ["973714476881"] 
 
 
-  filter {
-    name = "Virtualization"
-    values = [ "hvm" ]
-  
+ filter {
+  name   = "virtualization-type"
+  values = ["hvm"]
 }
   
+}
+
+output "mongodbinfo" {
+  value = data.aws_ami.mongodbinfo
 }
