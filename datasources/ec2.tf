@@ -10,6 +10,6 @@ data "aws_ami" "DevOps_amid" {
   
 }
 
-output "mongodbinfo" {
+output "devops_ami_id" {
   value = data.aws_ami.DevOps_amid.id
 }
