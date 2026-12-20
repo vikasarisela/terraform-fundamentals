@@ -6,7 +6,7 @@ terraform {
     }
   }
   backend "s3" {
-    bucket       = "remote-terraform-vik"
+    bucket       = "remote-state-vikas"
     key          = "remote-state-practive"
     region       = "us-east-1"
     encrypt      = true
