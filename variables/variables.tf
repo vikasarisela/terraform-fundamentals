@@ -17,3 +17,9 @@ variable "instances" {
   type = list
   default = ["mongodb","sqldb"]
   }
+
+  variable "domain_name" {
+    type = string
+  default = "devopslearning.fun"
+    
+  }

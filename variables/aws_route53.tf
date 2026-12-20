@@ -6,4 +6,5 @@ resource "aws_route53_record" "roboshop" {
   ttl     = 1
   records = [aws_instance.terraform[count.index].private_ip]
   allow_overwrite = true
+  depends_on = [aws_instance.terraform]
 }
