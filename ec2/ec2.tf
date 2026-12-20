@@ -1,6 +1,7 @@
 resource "aws_instance" "terraform" {
   ami           = var.ami_id
   instance_type = var.instance_type
+  subnet_id = "subnet-068965af7cdc390de"
 
   tags = {
     Name = "example_ec2"
