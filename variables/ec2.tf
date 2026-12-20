@@ -1,10 +1,11 @@
 resource "aws_instance" "terraform" {
+  count = 2 
   ami           = var.ami_id
-  instance_type = var.instance_type
+  instance_type = var.environment == "dev" ? "t3.micro" : "t3.medium"
   subnet_id = "subnet-068965af7cdc390de"
-
+  vpc_security_group_ids = [aws_security_group.allow_all_sg.id]
   tags = {
-    Name = "example_ec2"
+    Name = var.instances[count.index]
     terraform = true
   }
 }

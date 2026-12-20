@@ -5,5 +5,15 @@ variable "ami_id" {
 
 variable "instance_type" {
     type = string
- # default = "t3.micro"
+   default = "t3.micro"
 }
+
+variable "environment" {
+   type = string
+   default = "dev"
+}
+
+variable "instances" {
+  type = list
+  default = ["mongodb","sqldb"]
+  }
