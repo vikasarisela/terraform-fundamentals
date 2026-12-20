@@ -1,4 +1,4 @@
-data "aws_ami" "mongodbinfo" {
+data "aws_ami" "DevOps_amid" {
    most_recent = true
   owners      = ["973714476881"] 
 
@@ -11,5 +11,5 @@ data "aws_ami" "mongodbinfo" {
 }
 
 output "mongodbinfo" {
-  value = data.aws_ami.mongodbinfo
+  value = data.aws_ami.DevOps_amid.id
 }
